@@ -4,12 +4,7 @@
 **Full Stack Developer**  
 📍 Illinois  
 📧 leonmartinez1801@gmail.com
----
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Len1801/Len1801/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Len1801/Len1801/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Len1801/Len1801/output/github-contribution-grid-snake.svg">
-</picture>
+
 ---
 
 ## 🚀 About Me
